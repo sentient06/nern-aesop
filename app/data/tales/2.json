@@ -65,7 +65,7 @@
       ]
     },
     "roman": {
-      "title": "E·wamangor delin",
+      "title": "E·wamangor int",
       "paragraphs": [
         [
           "Cadhad echant Mahal dawen, odunc den eni vangath, a chídant den am bangad:",
@@ -75,17 +75,17 @@
           "Ach io min ed in·esteryn ebenneb anden:",
           "\"Alae,",
           "amman gwamangog haed nad,",
-          "sennui gellad nan i·ñgennedai den an im?\"",
+          "sennui gellad nan i·ñgennaid den an im?\"",
           "E·gadhad dambent, \"Bauron 'ennedai nodui hí,",
           "ach anna din guir.\""
         ],
         [
-          "E·bent he gammui añ·geliad ben velch añ gannada údir, i ú-grith ída oh in·aenyr."
+          "E·bent he gammui añ·geliad ben velch añ gannada údir, i ú-grith îd oh in·aenyr."
         ]
       ]
     },
     "beleriand": {
-      "title": " ",
+      "title": " ",
       "paragraphs": [
         [
           "              ",
@@ -100,12 +100,12 @@
           "   "
         ],
         [
-          "              "
+          "             "
         ]
       ]
     },
     "tengwar": {
-      "title": " ",
+      "title": " ",
       "paragraphs": [
         [
           "              ",
@@ -120,19 +120,19 @@
           "   "
         ],
         [
-          "              "
+          "             "
         ]
       ]
     },
     "glossary": [
-      "tolen",
+      "ent",
       "Mahal",
       "cída-",
       "gwamanga-",
       "astaron",
       "saed",
-      "gannada",
-      "ída"
+      "gannada-",
+      "îd"
     ]
   },
   "chambry": "2",

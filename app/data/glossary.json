@@ -179,7 +179,7 @@
       "url": "https://quettamorphosis.elvish.nz/?s=&i=nu%3A.kol&off=PE%2C4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D&mb=19JASGR%3A0#rule-19JASGR"
     }
   },
-  "tolen": {
+  "_tolen": {
     "meaning": "statue",
     "type": "noun",
     "sources": [
@@ -199,6 +199,29 @@
     "compound": {
       "name": "tol+inā",
       "url": "https://quettamorphosis.elvish.nz/index.html?s=&i=tol.ina%3A&off=PE%2C4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-EM1Z87"
+    }
+  },
+  "ent": {
+    "meaning": "statue",
+    "type": "noun",
+    "comment": "PE ✶emtā \"a depiction, a likeness, a represented object\", with hypothetical semantic narrowing meaning \"a fashioned likeness, an image\", and a further proposed specialisation for \"statue\"",
+    "sources": [
+      { 
+        "name": "√EM",
+        "type": "root",
+        "meaning": "depict, portray",
+        "url": "https://eldamo.org/content/words/word-3355749073.html"
+      },
+      {
+        "name": "-ta",
+        "type": "suffix",
+        "meaning": "noun suffix, single product of an action",
+        "url": "https://eldamo.org/content/words/word-1871709441.html"
+      }
+    ],
+    "compound": {
+      "name": "em+ta",
+      "url": "https://quettamorphosis.elvish.nz/?s=&i=emta&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
     }
   },
   "cída-": {
@@ -301,7 +324,7 @@
       "url": "https://quettamorphosis.elvish.nz/index.html?s=&i=sa.iti&off=PE%2C4YMLLL%2CD4SY8V%2CDGIAQL%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C18HPRET%2C19H0Q4R%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D&ri=19JASGR%3AapplyToMorphemes%3D0"
     }
   },
-  "gannada": {
+  "gannada-": {
     "meaning": "gain, profit",
     "type": "noun",
     "comment": "based on ᴺS verb ganna-",
@@ -325,7 +348,7 @@
       "url": "https://quettamorphosis.elvish.nz/index.html?s=&i=gjanta.ta&off=PE%2C4YMLLL%2CD4SY8V%2CDGIAQL%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C18HPRET%2C19H0Q4R%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D&ri=19JASGR%3AapplyToMorphemes%3D0"
     }
   },
-  "ída": {
+  "îd": {
     "meaning": "even",
     "comment": "based on ᴺQ. éta",
     "sources": [
