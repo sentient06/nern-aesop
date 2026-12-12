@@ -29,6 +29,20 @@ export function GreekSection({ title, paragraphs, setHoveredSentence, hoveredSen
       </div>
     );
   }
+
+  export function LeftSindarinSection({ title, paragraphs, setHoveredSentence, hoveredSentence }) {
+    return (
+      <div className="tale-box">
+        <TaleTextWrapper
+          title={title}
+          paragraphs={paragraphs}
+          setHoveredSentence={setHoveredSentence}
+          hoveredSentence={hoveredSentence}
+          translate={false}
+        />
+      </div>
+    );
+  }
   
   export function SindarinSection({
     transliteration,
@@ -60,8 +74,8 @@ export function GreekSection({ title, paragraphs, setHoveredSentence, hoveredSen
         <div className="tale-box">
           { scriptType === 'beleriand' && (
             <TaleTextWrapper
-              title={beleriand.title}
-              paragraphs={beleriand.paragraphs}
+              title={beleriand?.title}
+              paragraphs={beleriand?.paragraphs}
               extraClass="beleriand"
               scriptClass="tengwar"
               setHoveredSentence={setHoveredSentence}
@@ -71,8 +85,8 @@ export function GreekSection({ title, paragraphs, setHoveredSentence, hoveredSen
           )}
           { scriptType === 'tengwar' && (
             <TaleTextWrapper
-              title={tengwar.title}
-              paragraphs={tengwar.paragraphs}
+              title={tengwar?.title}
+              paragraphs={tengwar?.paragraphs}
               extraClass="tengwar"
               scriptClass="tengwar"
               setHoveredSentence={setHoveredSentence}
@@ -82,8 +96,8 @@ export function GreekSection({ title, paragraphs, setHoveredSentence, hoveredSen
           )}
           { scriptType === 'roman' && (
             <TaleTextWrapper
-              title={roman.title}
-              paragraphs={roman.paragraphs}
+              title={roman?.title}
+              paragraphs={roman?.paragraphs}
               extraClass="roman"
               setHoveredSentence={setHoveredSentence}
               hoveredSentence={hoveredSentence}
@@ -92,8 +106,8 @@ export function GreekSection({ title, paragraphs, setHoveredSentence, hoveredSen
           )}
           { scriptType === 'gloss' && (
             <TaleTextWrapper
-              title={roman.title}
-              paragraphs={roman.paragraphs}
+              title={roman?.title}
+              paragraphs={roman?.paragraphs}
               extraClass="roman"
               setHoveredSentence={setHoveredSentence}
               hoveredSentence={hoveredSentence}

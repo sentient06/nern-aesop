@@ -6,7 +6,7 @@ import {
 } from "../lib/tales.server.js";
 import { findWordsInGlossary } from "../lib/glossary.server.js";
 import { RefSection, RadioGroup, Glossary } from "../components/utils";
-import { GreekSection, EnglishSection, SindarinSection } from "../components/taleGroups";
+import { GreekSection, EnglishSection, SindarinSection, LeftSindarinSection } from "../components/taleGroups";
 
 export async function loader({ params }) {
   const match = /^tale-(\d+)\.html$/.exec(
@@ -72,18 +72,27 @@ export default function Tale({ loaderData }) {
               handleChange={handleChange}
               options={[
                 { value: 'gr', label: 'Greek' },
-                { value: 'en', label: 'English' }
+                { value: 'en', label: 'English' },
+                { value: 'sr', label: 'Sindarin' }
               ]}
             />
-            { showGreek === 'gr' ? (
+            { showGreek === 'gr' && (
               <GreekSection
                 {...greek.original}
                 setHoveredSentence={setHoveredSentence}
                 hoveredSentence={hoveredSentence}
               />
-            ) : (
+            )}
+            { showGreek === 'en' && (
               <EnglishSection
                 {...english.translation}
+                setHoveredSentence={setHoveredSentence}
+                hoveredSentence={hoveredSentence}
+              />
+            )}
+            { showGreek === 'sr' && (
+              <LeftSindarinSection
+                {...sindarin.roman}
                 setHoveredSentence={setHoveredSentence}
                 hoveredSentence={hoveredSentence}
               />

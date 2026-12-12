@@ -369,5 +369,339 @@
       "name": "ēta",
       "url": "https://quettamorphosis.elvish.nz/index.html?s=&i=e%3Ata&off=PE%2C4YMLLL%2CD4SY8V%2CDGIAQL%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C16HSN5B%2C1A7WZRV%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1TGICH7%2C1X9M9DD%2C1XN4L2D&on=14ZYNUV&ri=19JASGR%3AapplyToMorphemes%3D0#rule-EM1Z87"
     }
+  },
+  "aechas": {
+    "meaning": "closeness, proximity",
+    "type": "noun",
+    "comment": "",
+    "sources": [
+      {
+        "name": "aech",
+        "type": "adjective",
+        "meaning": "close, nearby",
+        "url": "https://sindarin.dictionary.elvish.nz/words/aech.html"
+      },
+      {
+        "name": "-as",
+        "type": "suffix",
+        "meaning": "abstract-noun suffix"
+      }
+    ]
+  },
+  "belia-": {
+    "meaning": "to strengthen",
+    "type": "verb",
+    "comment": "(lit.) make strong",
+    "sources": [
+      {
+        "name": "√BEL",
+        "type": "root",
+        "url": "https://eldamo.org/content/words/word-1176845407.html"
+      }
+    ],
+    "compound": {
+      "name": "bel+jā",
+      "url": "https://quettamorphosis.elvish.nz/index.html?s=&i=bel.ja%3A&off=4YMLLL%2CD4SY8V%2CDGIAQL%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2CW9STRH%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-DGIAQL"
+    }
+  },
+  "ethan": {
+    "meaning": "therefore, consequently, and so",
+    "type": "adverb",
+    "comment": "",
+    "sources": [
+      {
+        "name": "et",
+        "type": "preposition",
+        "meaning": "out (of), forth",
+        "url": "https://eldamo.org/content/words/word-683380969.html?neo"
+      },
+      {
+        "name": "san-",
+        "type": "pronoun",
+        "meaning": "that",
+        "url": "https://eldamo.org/content/words/word-911505919.html?neo"
+      }
+    ],
+    "compound": {
+      "name": "",
+      "url": ""
+    }
+  },
+  "amen-": {
+    "meaning": "ascend, go up",
+    "type": "verb",
+    "comment": "",
+    "sources": [
+      {
+        "name": "√AM",
+        "type": "root",
+        "meaning": "up",
+        "url": "https://eldamo.org/content/words/word-77954691.html"
+      },
+      {
+        "name": "√MEN",
+        "type": "root",
+        "meaning": "go, move",
+        "url": "https://eldamo.org/content/words/word-249819983.html"
+      }
+    ],
+    "url": "https://sindarin.dictionary.elvish.nz/words/amen.html"
+  },
+  "meria-": {
+    "meaning": "to feast",
+    "type": "verb",
+    "comment": "",
+    "sources": [
+      {
+        "name": "√M(B)ER",
+        "type": "root",
+        "meaning": "feast, festive",
+        "url": "https://eldamo.org/content/words/word-3818864254.html"
+      },
+      {
+        "name": "-yā",
+        "type": "suffix",
+        "meaning": "causative suffix",
+        "url": "https://eldamo.org/content/words/word-2262509551.html?neo"
+      }
+    ],
+    "compound": {
+      "name": "mer+jā",
+      "url": "https://quettamorphosis.elvish.nz/index.html?s=&i=mer.ja%3A&off=4YMLLL%2CD4SY8V%2CDGIAQL%2CHF6JVP%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C18HPRET%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    }
+  },
+  "polas": {
+    "sources": [
+      {
+        "name": "ú-",
+        "type": "prefix",
+        "meaning": "no, not, negative",
+        "url": "https://eldamo.org/content/words/word-1438153453.html"
+      },
+      {
+        "name": "√POL",
+        "type": "root",
+        "meaning": "can, have physical power and ability",
+        "url": "https://eldamo.org/content/words/word-1890828511.html"
+      },
+      {
+        "name": "-ssē",
+        "type": "suffix",
+        "meaning": "abstract noun",
+        "url": "https://eldamo.org/content/words/word-109958047.html?neo"
+      }
+    ]
+  },
+  "úbolas": {
+    "meaning": "inability",
+    "type": "noun",
+    "comment": "",
+    "sources": [
+      {
+        "name": "ú-",
+        "type": "prefix",
+        "meaning": "no, not, negative",
+        "url": "https://eldamo.org/content/words/word-1438153453.html"
+      },
+      {
+        "name": "polas",
+        "type": "noun",
+        "meaning": "ability",
+        "url": "https://sindarin.dictionary.elvish.nz/words/polas.html"
+      }
+    ]
+  },
+  "barthas": {
+    "meaning": "punishment",
+    "type": "noun",
+    "comment": "",
+    "sources": [
+      {
+        "name": "mbarta",
+        "type": "verb",
+        "meaning": "to define, decree, destine",
+        "url": "https://eldamo.org/content/words/word-4126993751.html?neo"
+      }
+    ],
+    "compound": {
+      "name": "mbarta+ssē",
+      "url": "https://quettamorphosis.elvish.nz/index.html?s=&i=mbartasse%3A&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    }
+  },
+  "ragas": {
+    "meaning": "violation, breach, infringement",
+    "type": "noun",
+    "comment": "",
+    "sources": [
+      {
+        "name": "",
+        "type": "",
+        "url": ""
+      }
+    ],
+    "compound": {
+      "name": "",
+      "url": ""
+    }
+  },
+  "aeanna": {
+    "meaning": "",
+    "type": "",
+    "comment": "",
+    "sources": [
+      {
+        "name": "",
+        "type": "",
+        "url": ""
+      }
+    ],
+    "compound": {
+      "name": "",
+      "url": ""
+    }
+  },
+  "mellonnas": {
+    "meaning": "",
+    "type": "",
+    "comment": "",
+    "sources": [
+      {
+        "name": "",
+        "type": "",
+        "url": ""
+      }
+    ],
+    "compound": {
+      "name": "",
+      "url": ""
+    }
+  },
+  "tenn": {
+    "meaning": "",
+    "type": "",
+    "comment": "",
+    "sources": [
+      {
+        "name": "",
+        "type": "",
+        "url": ""
+      }
+    ],
+    "compound": {
+      "name": "",
+      "url": ""
+    }
+  },
+  "ragassa": {
+    "meaning": "",
+    "type": "",
+    "comment": "",
+    "sources": [
+      {
+        "name": "",
+        "type": "",
+        "url": ""
+      }
+    ],
+    "compound": {
+      "name": "",
+      "url": ""
+    }
+  },
+  "enu": {
+    "meaning": "",
+    "type": "",
+    "comment": "",
+    "sources": [
+      {
+        "name": "",
+        "type": "",
+        "url": ""
+      }
+    ],
+    "compound": {
+      "name": "",
+      "url": ""
+    }
+  },
+  "enu pi": {
+    "meaning": "",
+    "type": "",
+    "comment": "",
+    "sources": [
+      {
+        "name": "",
+        "type": "",
+        "url": ""
+      }
+    ],
+    "compound": {
+      "name": "",
+      "url": ""
+    }
+  },
+  "annant": {
+    "meaning": "",
+    "type": "",
+    "comment": "",
+    "sources": [
+      {
+        "name": "",
+        "type": "",
+        "url": ""
+      }
+    ],
+    "compound": {
+      "name": "",
+      "url": ""
+    }
+  },
+  "gwesg": {
+    "meaning": "",
+    "type": "",
+    "comment": "",
+    "sources": [
+      {
+        "name": "",
+        "type": "",
+        "url": ""
+      }
+    ],
+    "compound": {
+      "name": "",
+      "url": ""
+    }
+  },
+  "gwesgas": {
+    "meaning": "",
+    "type": "",
+    "comment": "",
+    "sources": [
+      {
+        "name": "",
+        "type": "",
+        "url": ""
+      }
+    ],
+    "compound": {
+      "name": "",
+      "url": ""
+    }
+  },
+  "ian": {
+    "meaning": "",
+    "type": "",
+    "comment": "",
+    "sources": [
+      {
+        "name": "",
+        "type": "",
+        "url": ""
+      }
+    ],
+    "compound": {
+      "name": "",
+      "url": ""
+    }
   }
 }

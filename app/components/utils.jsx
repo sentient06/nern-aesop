@@ -51,7 +51,7 @@ export function TaleTextWrapper({
   return (
     <div className={`tale-text-wrapper ${scriptClass}`}>
       {titleObj}
-      {paragraphs.map((paragraph, paragraphIndex, arr) => {
+      {paragraphs?.map((paragraph, paragraphIndex, arr) => {
         const isMoral = arr.length - 1 === paragraphIndex;
         return (
           <p key={paragraphIndex} className={isMoral ? 'moral' : ''} translate={translate ? 'yes' : 'no'}>
