@@ -544,9 +544,9 @@
       "url": ""
     }
   },
-  "aeanna": {
-    "meaning": "",
-    "type": "",
+  "aeanna-": {
+    "meaning": "to sacrifice",
+    "type": "verb",
     "comment": "",
     "sources": [
       {
@@ -561,8 +561,8 @@
     }
   },
   "mellonnas": {
-    "meaning": "",
-    "type": "",
+    "meaning": "friendship",
+    "type": "noun",
     "comment": "",
     "sources": [
       {
@@ -577,8 +577,8 @@
     }
   },
   "tenn": {
-    "meaning": "",
-    "type": "",
+    "meaning": "yet",
+    "type": "adverb",
     "comment": "",
     "sources": [
       {
@@ -592,9 +592,9 @@
       "url": ""
     }
   },
-  "ragassa": {
-    "meaning": "",
-    "type": "",
+  "ragassa-": {
+    "meaning": "to violate, breach, infringe",
+    "type": "verb",
     "comment": "",
     "sources": [
       {
@@ -609,8 +609,8 @@
     }
   },
   "enu": {
-    "meaning": "",
-    "type": "",
+    "meaning": "even",
+    "type": "adverb",
     "comment": "",
     "sources": [
       {
@@ -625,8 +625,8 @@
     }
   },
   "enu pi": {
-    "meaning": "",
-    "type": "",
+    "meaning": "even if",
+    "type": "expression",
     "comment": "",
     "sources": [
       {
@@ -641,8 +641,8 @@
     }
   },
   "annant": {
-    "meaning": "",
-    "type": "",
+    "meaning": "nevertheless",
+    "type": "adverb",
     "comment": "",
     "sources": [
       {
@@ -673,8 +673,8 @@
     }
   },
   "gwesgas": {
-    "meaning": "",
-    "type": "",
+    "meaning": "weakness",
+    "type": "noun",
     "comment": "",
     "sources": [
       {
@@ -689,8 +689,8 @@
     }
   },
   "ian": {
-    "meaning": "",
-    "type": "",
+    "meaning": "to whom",
+    "type": "pronoun",
     "comment": "",
     "sources": [
       {
