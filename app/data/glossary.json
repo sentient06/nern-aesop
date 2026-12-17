@@ -373,7 +373,7 @@
   "aechas": {
     "meaning": "closeness, proximity",
     "type": "noun",
-    "comment": "",
+    "comment": "Neologism \"aech\" with an adjectival suffix and further abstract-noun suffix \"-as\".",
     "sources": [
       {
         "name": "aech",
@@ -423,14 +423,14 @@
       }
     ],
     "compound": {
-      "name": "",
-      "url": ""
-    }
+      "name": "et+sana",
+      "url": "https://quettamorphosis.elvish.nz/index.html?s=&i=et.sana&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "url": "https://sindarin.dictionary.elvish.nz/words/ethan.html"
   },
   "amen-": {
     "meaning": "ascend, go up",
     "type": "verb",
-    "comment": "",
     "sources": [
       {
         "name": "√AM",
@@ -450,7 +450,7 @@
   "meria-": {
     "meaning": "to feast",
     "type": "verb",
-    "comment": "",
+    "comment": "Based on S. mereth, meaning \"feast\".",
     "sources": [
       {
         "name": "√M(B)ER",
@@ -468,7 +468,8 @@
     "compound": {
       "name": "mer+jā",
       "url": "https://quettamorphosis.elvish.nz/index.html?s=&i=mer.ja%3A&off=4YMLLL%2CD4SY8V%2CDGIAQL%2CHF6JVP%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C18HPRET%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
-    }
+    },
+    "url": "https://sindarin.dictionary.elvish.nz/words/meria.html"
   },
   "polas": {
     "sources": [
@@ -495,7 +496,7 @@
   "úbolas": {
     "meaning": "inability",
     "type": "noun",
-    "comment": "",
+    "comment": "Negation of neologism polas, meaning \"ability\".",
     "sources": [
       {
         "name": "ú-",
@@ -509,12 +510,13 @@
         "meaning": "ability",
         "url": "https://sindarin.dictionary.elvish.nz/words/polas.html"
       }
-    ]
+    ],
+    "url": "https://sindarin.dictionary.elvish.nz/words/ubolas.html"
   },
   "barthas": {
     "meaning": "punishment",
     "type": "noun",
-    "comment": "",
+    "comment": "Based on neologism bartha-, meaning \"to doom, sentence\".",
     "sources": [
       {
         "name": "mbarta",
@@ -526,97 +528,120 @@
     "compound": {
       "name": "mbarta+ssē",
       "url": "https://quettamorphosis.elvish.nz/index.html?s=&i=mbartasse%3A&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
-    }
+    },
+    "url": "https://sindarin.dictionary.elvish.nz/words/barthas.html"
   },
   "ragas": {
     "meaning": "violation, breach, infringement",
     "type": "noun",
-    "comment": "",
+    "comment": "(lit.) \"a breaking\", based on Latin infrāctiō.",
     "sources": [
       {
-        "name": "",
-        "type": "",
-        "url": ""
+        "name": "√RAK",
+        "type": "root",
+        "meaning": "break",
+        "url": "https://eldamo.org/content/words/word-392680559.html"
       }
     ],
     "compound": {
-      "name": "",
-      "url": ""
-    }
+      "name": "raga+ssē",
+      "url": "https://quettamorphosis.elvish.nz/index.html?s=&i=raka.sse%3A&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D&mb=111SIVJ%3A0#rule-111SIVJ"
+    },
+    "url": "https://sindarin.dictionary.elvish.nz/words/ragas.html"
   },
   "aeanna-": {
     "meaning": "to sacrifice",
     "type": "verb",
-    "comment": "",
+    "comment": "Based on NS. aeant, meaning \"sacrifice\". This is a late compound, assuming that Elves didn't commit literal sacrifices.",
     "sources": [
       {
-        "name": "",
-        "type": "",
-        "url": ""
+        "name": "aeant",
+        "type": "noun",
+        "meaning": "sacrifice",
+        "url": "https://sindarin.dictionary.elvish.nz/words/aeant.html"
       }
     ],
-    "compound": {
-      "name": "",
-      "url": ""
-    }
+    "url": "https://sindarin.dictionary.elvish.nz/words/aeanna.html"
   },
   "mellonnas": {
     "meaning": "friendship",
     "type": "noun",
-    "comment": "",
+    "comment": "Based on S. mellon, meaning \"friend\".",
     "sources": [
       {
-        "name": "",
-        "type": "",
-        "url": ""
+        "name": "√MEL",
+        "type": "root",
+        "meaning": "love",
+        "url": "https://eldamo.org/content/words/word-2769778925.html"
+      },
+      {
+        "name": "-ondo",
+        "type": "suffix",
+        "meaning": "augmentative or masculine",
+        "url": "https://www.eldamo.org/content/words/word-3341885995.html"
+      },
+      {
+        "name": "-ssē",
+        "type": "suffix",
+        "meaning": "abstract noun",
+        "url": "https://eldamo.org/content/words/word-109958047.html?neo"
       }
     ],
     "compound": {
-      "name": "",
-      "url": ""
+      "name": "meln+ond+assē",
+      "url": "https://quettamorphosis.elvish.nz/index.html?s=&i=meln.ond.asse%3A&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-111SIVJ"
     }
   },
   "tenn": {
-    "meaning": "yet",
+    "meaning": "yet, up to the point",
     "type": "adverb",
-    "comment": "",
+    "comment": "Based on a series of Tolkien's late Quenya forms tensi 'up to now', tenta 'up to then' (PE22/157) and tenna 'up to, as far as'.",
     "sources": [
       {
-        "name": "",
-        "type": "",
-        "url": ""
+        "name": "√TEN",
+        "type": "root",
+        "meaning": "point aimed at",
+        "url": "https://eldamo.org/content/words/word-482541777.html"
+      },
+      {
+        "name": "✶-na",
+        "type": "suffix",
+        "meaning": "allative (to)",
+        "url": "https://eldamo.org/content/words/word-4781957.html"
       }
     ],
-    "compound": {
-      "name": "",
-      "url": ""
-    }
+    "url": "https://sindarin.dictionary.elvish.nz/words/tenn.html"
   },
   "ragassa-": {
     "meaning": "to violate, breach, infringe",
     "type": "verb",
-    "comment": "",
+    "comment": "Based on NS. ragas, meaning \"violation, breach, infringement\".",
     "sources": [
       {
-        "name": "",
-        "type": "",
-        "url": ""
+        "name": "ragas",
+        "type": "noun",
+        "meaning": "violation, breach, infringement",
+        "url": "https://sindarin.dictionary.elvish.nz/words/ragas.html"
+      },
+      {
+        "name": "-a",
+        "type": "suffix",
+        "meaning": "active verbal suffix",
+        "url": "https://eldamo.org/content/words/word-2339420969.html?neo"
       }
     ],
-    "compound": {
-      "name": "",
-      "url": ""
-    }
+    "url": "https://sindarin.dictionary.elvish.nz/words/ragassa.html"
   },
   "enu": {
     "meaning": "even",
     "type": "adverb",
-    "comment": "",
+    "comment": "Modelled on Tolkien's Quenya enwa \"yet\".",
     "sources": [
       {
-        "name": "",
-        "type": "",
-        "url": ""
+        "name": "√EN",
+        "type": "root",
+        "meaning": "go on doing",
+        "url": "https://eldamo.org/content/words/word-1260094701.html"
       }
     ],
     "compound": {
